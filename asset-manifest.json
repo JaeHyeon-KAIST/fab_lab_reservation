@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/fab_lab_reservation/static/css/main.ff0b2ab8.css",
+    "main.js": "/fab_lab_reservation/static/js/main.fae8c609.js",
+    "static/js/453.37a41411.chunk.js": "/fab_lab_reservation/static/js/453.37a41411.chunk.js",
+    "index.html": "/fab_lab_reservation/index.html",
+    "main.ff0b2ab8.css.map": "/fab_lab_reservation/static/css/main.ff0b2ab8.css.map",
+    "main.fae8c609.js.map": "/fab_lab_reservation/static/js/main.fae8c609.js.map",
+    "453.37a41411.chunk.js.map": "/fab_lab_reservation/static/js/453.37a41411.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ff0b2ab8.css",
+    "static/js/main.fae8c609.js"
+  ]
+}
