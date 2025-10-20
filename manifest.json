@@ -1,6 +1,6 @@
 {
-  "short_name": "React App",
-  "name": "Create React App Sample",
+  "short_name": "융합창의공작실 예약",
+  "name": "정인서 융합창의공작실 예약 페이지",
   "icons": [
     {
       "src": "favicon.ico",
